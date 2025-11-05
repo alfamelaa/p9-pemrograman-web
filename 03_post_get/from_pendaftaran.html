@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Mahasiswa Baru</title>
+</head>
+<body>
+    <h2>Form Pendaftaran Online Mahasiswa Baru</h2>
+    <form action="SOAL4.php" method="GET">
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+
+        <label for="tempat_lahir">Tempat Lahir:</label><br>
+        <input type="text" id="tempat_lahir" name="tempat_lahir" required><br><br>
+
+        <label for="tanggal">Tanggal Lahir:</label><br>
+        <select name="tanggal" id="tanggal" required>
+            <?php for ($i = 1; $i <= 31; $i++) echo "<option value='$i'>$i</option>"; ?>
+        </select>
+
+        <select name="bulan" id="bulan" required>
+            <?php for ($i = 1; $i <= 12; $i++) echo "<option value='$i'>$i</option>"; ?>
+        </select>
+
+        <select name="tahun" id="tahun" required>
+            <?php for ($i = 1980; $i <= 2005; $i++) echo "<option value='$i'>$i</option>"; ?>
+        </select><br><br>
+
+        <label for="alamat">Alamat Rumah:</label><br>
+        <textarea id="alamat" name="alamat" rows="4" cols="50" required></textarea><br><br>
+
+        <label>Jenis Kelamin:</label><br>
+        <input type="radio" id="pria" name="jenis_kelamin" value="Pria" required>
+        <label for="pria">Pria</label>
+        <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita" required>
+        <label for="wanita">Wanita</label><br><br>
+
+        <label for="asal_sekolah">Asal Sekolah:</label><br>
+        <input type="text" id="asal_sekolah" name="asal_sekolah" required><br><br>
+
+        <label for="nilai_uan">Nilai UAN:</label><br>
+        <input type="text" id="nilai_uan" name="nilai_uan" required><br><br>
+
+        <input type="submit" value="Kirim">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
